@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T13:36:01Z",
+  "synthesis": {
+    "headline": "High-shear, low-CAPE squall line sweeps Tennessee Valley to Appalachians; Rockies snow winds down, Northwest storms queue up",
+    "narrative": "The shortwave behind the overnight Mississippi tornado watch is crossing central Oklahoma this morning. It reaches the Lower Ohio Valley by 00Z and the western Northeast by 12Z Monday. SPC has an Enhanced Risk (3/5) over northern Mississippi, northern Alabama, far northwest Georgia, middle Tennessee and south-central Kentucky: a squall line with damaging winds, a few tornadoes from supercells in or ahead of the line, and some hail. This is a classic cool-season setup with strong shear and weak instability. Midlevel winds exceed 100 kt over the Ohio Valley after 21Z and the low-level jet tops 50 kt, but clouds and poor lapse rates limit buoyancy. Elevated storms will underperform; surface-based supercells can use the strong low-level shear. Gusts may reach the Appalachians and Mid-Atlantic this evening. Repeated storms bring 2-3 inches and scattered flash flooding to the Tennessee Valley and southern Appalachians (WPC Slight Risk, Flood Watches up). Behind the front, a 1032-1033 mb high over Montana and the Dakotas keeps snow going through this evening: 4-8 inches on Colorado's Palmer Divide, gusts near 50 mph.\n\nAt 500 mb a broad, open trough covers the central US, lowest at 551-556 dam over the Plains and Upper Midwest. A ridge near 588 dam over the Southeast and western Atlantic tightens the gradient on its east side, and a 70-75 kt subtropical jet over the northwest Gulf feeds its base. Satellite shows a comma cloud shield from the Great Lakes to the Gulf Coast. Narrow dry streaks near Kansas, Missouri and Oklahoma look like high-PV air wrapping into the wave. The flow is fast and unblocked, so the wave clears out quickly.\n\nOn Monday the system moves off into the Atlantic and the front sags to the Southeast coast. SPC has a Marginal Risk from the coastal Carolinas into southern Georgia (about 500 J/kg MLCAPE, a few damaging gusts). No excessive-rain areas are drawn, and the mild East cools to near average. From Wednesday on, a series of Pacific systems, led by a 952 hPa low offshore, brings multi-day heavy rain to the Northwest and the first serious Cascades snow of the season. Rain spreads across the South midweek, then a possible late-week East Coast low could bring coastal wind and rain and interior Northeast wintry weather; its track is uncertain. CPC turns a +9 dam Gulf of Alaska ridge (Dec 11-15) into a -12 dam trough (Dec 13-19).",
+    "climate_context": "A strong El Niño frames the season. The Oceanic Niño Index reached +2.73°C for September-November, up every season since early 2026, though the latest gain of +0.22°C was smaller. A vigorous subtropical jet across the Gulf, like today's 70-75 kt core over the northwest Gulf, is typical of El Niño cool seasons. It is one reason December severe weather in the Southeast, now on its latest round this week, deserves attention. Atlantic and East Pacific hurricane seasons ended November 30, and no tropical cyclones are active. CPC favors a mild Dec 11-15, with 70-90% odds of above-normal temperatures across the Northeast and 70-80% in the Upper Midwest. Teleconnection indices are six days stale and are left out.",
+    "regional_notes": "Early-morning SPC discussions (now expired): Tornado Watch 714 for northeast Louisiana and central Mississippi ran out at 6 AM CST, and MD 2506 expected a replacement watch this morning. MD 2505 (northeast Arkansas into western Kentucky) noted a 47 kt gust at Jonesboro, Arkansas (KARG) and a bigger damaging-wind threat after 12Z. Check SPC for current watches. In Canada, a 988 hPa low near the BC coast leads the deep Pacific system, and a dry-slotted comma low is crossing Ontario."
+  },
+  "sources": [
+    {
+      "key": "surface",
+      "title": "Surface Analysis",
+      "kind": "image",
+      "credit": "NOAA Weather Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.wpc.ncep.noaa.gov/sfc/namussfcwbg.gif",
+      "summary": "This 0900Z WPC analysis for 6 December shows a weak-to-moderate pressure pattern with a broad area of low pressure across the southern Plains. The strongest highs are over the northern Rockies and northern Plains, with centers near 1032-1033 mb over Montana and the Dakotas region, plus a third high of roughly 1026 mb over New England and the Canadian Maritimes. These are respectable winter anticyclones, though the western pair is tied to cold, dry air rather than anything dynamically active. Lows are modest: a pair of centers near 1001 mb over Oklahoma and the Texas Panhandle area, a wave near 1001 mb in the central Plains, and a weak 1018-1019 mb low off the Pacific Northwest and one over Southern California, so none of these is a deep system.\n\nA cold front trails from the southern Plains low southwestward into west Texas and then sags south-southeastward toward the western Gulf coast, where it appears to stall or sharpen near the Texas coast. A warm front or warm sector boundary extends east of the central Plains lows across Missouri toward the Ohio Valley, and a stationary-type boundary stretches from the Mid-Atlantic coast westward across the southern Appalachians and Tennessee Valley. A cold front also enters the Pacific Northwest coast, with a weak front near the Northwest and a trough over the interior West.\n\nThe tightest gradient sits on the east side of the high over the northern Rockies and Plains and around the Plains lows, where isobars are packed and observations suggest brisk winds. The gradient is slack across the Southeast, the Great Lakes, and much of the interior West, where isobars are widely spaced.\n\nThe surface pattern is focusing moisture and lift along the warm front and trough axis from the southern Plains into the Mid-Mississippi and Ohio Valleys, where southerly flow off the Gulf feeds dewpoints in the 60s and 70s in the warm sector. Rain and thunderstorm symbols cluster there and along the Gulf coast, and the Southeast coast also shows precipitation near the Carolina boundary. The cold air behind the front, with temperatures in the 20s and 30s across the northern tier, contrasts sharply with the 60s and 70s in the Gulf warm sector.",
+      "error": null
+    },
+    {
+      "key": "eccc_surface",
+      "title": "Canadian Surface Analysis",
+      "kind": "image",
+      "credit": "Environment and Climate Change Canada",
+      "status": "ok",
+      "display_url": "https://weather.gc.ca/data/analysis/947_100.gif",
+      "summary": "This CMC surface analysis, valid 00Z Sunday 6 December 2026, is dominated by a very deep low of 952 hPa on the left edge of the frame. It sits over the Pacific, with a densely packed isobar field around it, and its occluded and cold fronts sweep southeast toward the North American west coast. Its leading warm and occluded fronts are draped along the coast, with a secondary 988 hPa low near the coast of British Columbia (the coastline is hard to resolve at this scale, so that placement is approximate). The tightest pressure gradient on the chart is on the south and east flanks of the 952 hPa low, offshore, with a weaker gradient over the coastal mountains.\n\nInland, the pattern is much flatter. A 1031 hPa high over the northern Rockies/Plains region of the western US, with a cold front trailing from the lows across the central US, supports a broad, slowly moving cool airmass south of the border. A 1000 hPa low with a frontal wave sits near the central Canada/US border region, east of the highs at 1018, and a front extends southwestward from it toward the 1020 hPa low over the western US. I am less sure of exact province placement there. Farther east, a 1028 hPa high lies over the eastern US/Great Lakes region, with a 1000 hPa low and a cold front near the Atlantic Canada coast, and a 996 hPa low out over the North Atlantic east of the Canadian coast.\n\nThe upper part of the frame is high Arctic. Highs of 1018 to 1027 hPa over the Canadian Archipelago and Arctic Ocean are interspersed with weak lows near 1002 to 1015 hPa, and a stronger 990 to 994 hPa low with fronts lies near the Greenland/Baffin Island sector at upper right. These are modest Arctic lows, with a broad 1042 hPa high over northern Greenland and the Arctic Ocean side.\n\nOverall, the pattern pairs one vigorous Pacific system aimed at the west coast with weak ridging and a flat gradient across the continental interior.",
+      "error": null
+    },
+    {
+      "key": "upper_500mb",
+      "title": "500 mb Analysis",
+      "kind": "image",
+      "credit": "College of DuPage NEXLAB",
+      "status": "ok",
+      "display_url": "https://weather.cod.edu/wxdata/upper/US/500/US500.20261206.12.gif",
+      "summary": "The 500 mb pattern at 1200 UTC 6 December shows a large-scale trough over the central and eastern CONUS, with its core near the Great Plains and Upper Midwest, where height labels in the lower 550s dam (roughly 551-556) mark a broad closed-looking low, and heights climbing steadily toward the 570s and 580s over the Southeast and Gulf Coast. The wind barbs and shading depict a long, fast southwesterly river of flow from northern Mexico and Texas northeastward across the Mississippi and Ohio Valleys and the Appalachians toward the Northeast and Atlantic Canada, with the shaded wind maxima exceeding 70 kt near the Texas-Louisiana Gulf Coast and again over the northern Plains and Canadian border. That elongated southwest-to-northeast corridor of strong wind suggests the main jet is oriented along the eastern side of the trough, and the trough axis appears to tilt from northwest to southeast, consistent with a positive tilt, though the plotted contours alone do not fully pin down the axis.\n\nA separate shortwave and jet maximum sits over the Canadian Prairies and northern Plains, where a dark red max above 70 kt wraps around a lobe of lower heights near 550 dam. This feature looks like a distinct vorticity lobe rotating around the broader trough rather than a closed low, since the contours remain open to the west and the westerlies appear to wrap through it. The Plains low near 551-554 dam is the deepest height region on the chart, but it is not clearly isolated from the surrounding flow, so I would call it an open, deep trough with embedded lobes rather than a cutoff low.\n\nUpstream, the western US shows a quasi-zonal to weakly ridged pattern, with heights in the mid 560s dam off the Pacific Northwest and California coast and northwesterly flow weak to moderate. Farther south, the strong height gradient over the southern tier and a wind max of 70-75 kt over the northwestern Gulf mark the subtropical jet connecting to the trough's base.\n\nThis is a progressive-looking, high-gradient pattern rather than a blocked one: there is no anticyclone clearly poleward of a closed low, so no Rex block or omega block is present. The west-to-east flow carries energy quickly through the base of the trough, and the amplitude is moderate to large in the east, with a strong ridge over the Southeast and western Atlantic (near 588 dam) intensifying the gradient along the trough's eastern flank.",
+      "error": null
+    },
+    {
+      "key": "airmass",
+      "title": "Air Mass RGB (GOES-19)",
+      "kind": "image",
+      "credit": "NOAA NESDIS / GOES East",
+      "status": "ok",
+      "display_url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/AirMass/20263401321_GOES19-ABI-CONUS-AirMass-2500x1500.jpg",
+      "summary": "This 13:21Z air mass RGB on 6 December shows a large, comma-shaped cloud shield stretching from the western Great Lakes and Upper Midwest southwestward through Missouri and the lower Mississippi Valley to the central Gulf Coast. The southern end of that band, over Mississippi, Alabama and the adjacent Gulf waters, has more textured, bright white cloud tops that look like the most organized deep convection in the scene. The boundary between the cloud band and the green tropical air over the Southeast and Gulf is sharp, which marks the likely corridor of the surface cold front and the strongest upper-level flow.\n\nWest of that band, a broad orange-red dry area covers the southern Plains and Rockies, from Colorado and Kansas into Oklahoma, Texas and northern Mexico. It appears to wrap around the back of the trough, and the narrow, elongated reds and dark oranges along the western edge of the cloud mass, near the Kansas-Missouri-Oklahoma area, are the most compact, stratospheric-intrusion-like features in the image. A smaller dry tongue curves over the Dakotas and Nebraska toward the north side of the system.\n\nOver the Pacific Northwest and the northeast Pacific, saturated purple and deep blue with embedded white cloud bands mark a cold, dry upper troposphere with a separate system. A curved cloud arc reaching toward California and Nevada suggests a trough and upstream cold front approaching the West Coast.\n\nEast of the Appalachians the Atlantic seaboard is mostly blue-green, indicating moderately moist air with scattered cirrus streaks over the western Atlantic. Another dry orange region sits at the far upper right off Atlantic Canada, which is consistent with a separate trough or ridge-edge feature offshore. The Gulf of Mexico, Florida, Cuba and the Caribbean are uniformly green to yellow-green, with only small cloud clusters, so the tropical air mass there looks quiet.",
+      "error": null
+    },
+    {
+      "key": "airmass_fd",
+      "title": "Air Mass RGB Full Disk (GOES-19)",
+      "kind": "image",
+      "credit": "NOAA NESDIS / GOES East",
+      "status": "ok",
+      "display_url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/AirMass/20263401310_GOES19-ABI-FD-AirMass-1808x1808.jpg",
+      "summary": "This 13:10Z GOES-19 Air Mass composite is dominated by green tropical moisture across the equatorial Pacific, Central America, northern South America and the Caribbean, with the clearest convective signal a broken band of white cloud clusters from roughly 5-10N over the eastern Pacific into Panama and Colombia. This is consistent with the ITCZ, with a thinner, more cirrus-like streak running along the northern coast of South America. Mexico and the western Gulf are comparatively quiet, while the western Atlantic north of the Caribbean sits under olive-brown shading that suggests drier mid- and upper-level air, most likely subsident rather than a stratospheric intrusion given how broad and diffuse it is.\n\nAt high latitudes, the colors mark the polar-side airmass boundary. Deep purple and blue dominate the northern Canadian and Arctic rim, and the sharp transition to green and brown across southern Canada and the northern tier of the U.S. delineates the cold-side airmass, with the implied polar jet corridor running along that gradient. Two compact comma-shaped features stand out on the cyclonic side of that flow: a bright cloud shield with a dark orange-brown dry slot near the Great Lakes and Ontario, and a curled orange-brown feature southeast of Newfoundland over the Atlantic. The curled orange-brown features are the best candidates for dry, high-PV air wrapping into mature extratropical systems, with a long cloud band trailing southwest from the Atlantic system toward Bermuda and the subtropical Atlantic.\n\nIn the Southern Hemisphere, a tightly wound cyclone with a spiral cloud pattern and orange-brown dry core is visible over the southeast Pacific, well offshore of southern Chile, and is the most vivid vortex on the disk. Cloudiness over southeastern South America, from Uruguay and southern Brazil out over the adjacent Atlantic, looks frontal or convective, with a comma-shaped cloud mass trailing along the southern Brazilian coast toward the southwest Atlantic.",
+      "error": null
+    },
+    {
+      "key": "cpc_610day",
+      "title": "CPC 6-10 Day Temperature Outlook",
+      "kind": "image",
+      "credit": "NOAA Climate Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/610temp.new.gif",
+      "summary": "This CPC outlook for December 11-15 favors above-normal temperatures across most of the contiguous US, with the highest confidence in the Northeast and Upper Midwest. The darkest shading, 70-90% odds of above normal, covers Maine, northern New England and New York, with 70-80% extending across Minnesota, Wisconsin, Michigan, Pennsylvania and the northern Mid-Atlantic. Probabilities step down smoothly to 60-70% over the Dakotas, Iowa, Illinois, Indiana and Ohio, and to 40-60% across the Northwest, central Plains and Southeast, with only weak 33-40% leanings along the Pacific coast and much of the Great Basin.\n\nThe only below-normal signal in the lower 48 is none at all; instead a gray near-normal (equal chances) region stretches from Utah and Colorado southeastward through New Mexico, most of Texas and Louisiana. In Alaska the pattern is split, with 40-50% odds of below normal over western and southwestern Alaska, near normal over the interior and east, and above normal confined to the Panhandle. Hawaii leans above normal.\n\nBecause this chart plots probability categories rather than temperature departures or heights, the circulation can only be inferred. The warmth in the northern tier and Northeast, the cool lean in western Alaska and the equal-chances corridor in the Southwest and southern Plains are consistent with a mean pattern that keeps colder air bottled up over the Bering Sea and western Alaska while Pacific-origin air floods the northern US. That would suggest persistence of a ridge-dominated regime over the central and eastern US, but this is an inference from the surface signal, not something the map shows directly.\n\nThe map offers no clear sign of regime breakdown within the window. The tight gradient from 80-90% in New England to near normal across the southern Rockies and Texas hints that any pattern change would show up first along that southern boundary, where confidence is lowest. Forecasters would want the accompanying 500 mb height outlook to confirm the pattern before trusting persistence into week two.",
+      "error": null
+    },
+    {
+      "key": "cpc_610day_500mb",
+      "title": "CPC 6-10 Day 500 mb Height Outlook",
+      "kind": "image",
+      "credit": "NOAA Climate Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/610day.03.gif",
+      "summary": "This is the CPC 6-10 day 500 mb height and anomaly prognostic, made 05 Dec 2026 and valid Dec 11-15. Contours are labeled in meters (5100 to 5880 m, i.e. 510 to 588 dam), and the dashed anomaly lines are at 60 m (6 dam) intervals, with red positive and blue negative. The anomaly labels appear to read in meters too (30, 60, 90 m, or about 3, 6, 9 dam), which I take as the chart's own labeling rather than a true 90 dam departure.\n\nThe strongest positive anomaly is a broad red-dashed area over the northeast Pacific and the Gulf of Alaska, with labeled lines near 30 and 90 m, so a core of roughly +9 dam off the Alaska panhandle and British Columbia coast. A second positive area covers Greenland and the Davis Strait, and a third lies well out over the western Atlantic. The negative anomaly center is over northwestern Canada and interior Alaska, with blue dashed lines near 60 m (about -6 dam) extending southeast toward the northern Plains. Weaker negative anomalies appear over the Southwest and Texas, and across the Great Lakes and Midwest.\n\nThe mean flow shows a ridge axis along or just off the Pacific coast, tilting up into Alaska, with a trough axis downstream over north-central Canada and the northern Rockies, where the contours dip southward. The implied jet corridor, where height contours are most tightly packed, runs from the Pacific across the northern tier of the United States. The gradient appears strongest across the Pacific Northwest and northern Plains.\n\nOn amplification, the ridge is retreating westward and its positive anomalies are confined to the Pacific and Alaska rather than extending into interior western North America. The zero-anomaly line (purple dashed) runs roughly along the West Coast and northern Rockies and then curves back over the Plains, so the positive anomaly touches only the coastal edge of western North America. Downstream flow looks fairly zonal over the contiguous U.S., with modest troughing in the east, so the pattern favors a cold-leaning northern and central tier rather than a strongly amplified western ridge.",
+      "error": null
+    },
+    {
+      "key": "cpc_814day_500mb",
+      "title": "CPC 8-14 Day 500 mb Height Outlook",
+      "kind": "image",
+      "credit": "NOAA Climate Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.cpc.ncep.noaa.gov/products/predictions/814day/814day.03.gif",
+      "summary": "This is the CPC 8-14 day 500 mb height outlook, made Dec 5 and valid Dec 13-19, 2026. Contours are labeled in meters (5220 to 5820, i.e. 522-582 dam), with dashed anomaly lines at 60 m (6 dam) intervals. The anomaly labels read -60, -120, 30 and 0, which in dam are -6, -12, +3 and 0.\n\nThe strongest feature is a broad negative anomaly over the Gulf of Alaska and northwestern Canada, with the -120 m (about -12 dam) label near the Alaska panhandle and a cyclonic trough carrying the tightest contour packing along the Pacific Northwest and British Columbia coast. A second negative area, near -60 m (-6 dam), covers the Great Lakes and the central and eastern U.S., so the pattern reads as a trough downstream of the western height gradient. The contours there show cyclonic curvature, which fits that reading.\n\nThere is no positive anomaly over western Canada, the northern Rockies, or the northern Plains. That region sits on the dense, west-to-east contour gradient with a 0 line and negative values nearby, consistent with fast zonal-to-northwesterly flow. The positive centers are well removed: a +30 m (about +3 dam) closed area over the Southwest and northern Mexico, and a weak positive area off the Southeast U.S. Atlantic coast. The ridge, such as it is, has retreated to the Southwest and northern Mexico rather than anchoring in the northern Rockies.\n\nAnother positive anomaly (+30 m, about +3 dam) sits over the Greenland and eastern Arctic Canada sector, with a +30 label near northeastern Greenland and a ridge in the contours there. Read together, the chart implies Pacific-origin flow crossing the northern tier with a mean trough in the East and the main ridge retreated to the Southwest, though the positive anomalies themselves are modest.",
+      "error": null
+    },
+    {
+      "key": "ero_day1",
+      "title": "Excessive Rainfall Outlook (Day 1)",
+      "kind": "image",
+      "credit": "NOAA Weather Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.wpc.ncep.noaa.gov/qpf/94ewbg.gif",
+      "summary": "Only two categories appear on this Day 1 outlook, valid 12Z Sunday December 6 to 12Z Monday December 7, 2026: a broad Marginal (green, at least 5%) area and an embedded Slight (yellow, at least 15%) area. No Moderate or High risk is drawn. The Marginal area forms a northeast-southwest elongated swath from roughly the Gulf Coast states of Mississippi and Alabama, across Tennessee and northern Georgia, into the central and southern Appalachians, including eastern Kentucky, western Virginia and the western Carolinas. The Slight risk, the highest category on the chart, sits inside that swath over Tennessee and adjacent parts of northern Alabama, southern Kentucky, northern Georgia and the southern Appalachian spine, extending toward the western North Carolina and southwest Virginia border region. The orientation of the swath, a long southwest-to-northeast band, is the shape typically produced by a slow-moving frontal boundary with repeated rounds of heavy rain. The chart itself does not show a front, and nothing in the outlook suggests a tropical system. The eastern end of the risk area also overlaps the Appalachians, so terrain enhancement is plausible there, but that is an inference from the geography, not something the chart plots.",
+      "error": null
+    },
+    {
+      "key": "ero_day2",
+      "title": "Excessive Rainfall Outlook (Day 2)",
+      "kind": "image",
+      "credit": "NOAA Weather Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.wpc.ncep.noaa.gov/qpf/98ewbg.gif",
+      "summary": "This Day 2 Excessive Rainfall Outlook, valid 12Z Monday December 7 through 12Z Tuesday December 8, 2026, has no risk areas drawn anywhere. Across the entire contiguous United States there are no Marginal, Slight, Moderate or High contours, and the chart carries a text statement across the central states that the probability of rainfall exceeding flash flood guidance is less than 5 percent. That is below even the Marginal threshold of at least 5 percent shown in the legend. The map is blank from the Pacific Northwest and California through the Plains, Gulf Coast, Southeast and Northeast. Because no risk is outlined, there is nothing to compare against a typical Day 1 depiction for the same period, and no system is being flagged for a flash flood threat. This is a no-risk product, which is common in early December when widespread heavy rainfall is not expected, though it says nothing about ordinary, non-excessive rain or snow that may still occur.",
+      "error": null
+    },
+    {
+      "key": "wpc_discussion",
+      "title": "WPC Short Range Forecast Discussion",
+      "kind": "text",
+      "credit": "NOAA Weather Prediction Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "As of 215 AM EST Sunday, Dec 6, 2026, a Plains low is moving east into the Tennessee and Ohio Valleys.\n\nHeavy rain: Slight Risk (level 2/4) Excessive Rainfall Outlook for the Tennessee Valley, Central/Southern Appalachians, and southern Ohio Valley Sunday. Totals of 2-3 inches may cause scattered flash flooding. Flood Watches are up.\n\nSevere storms: Enhanced Risk (level 3/5) for much of the Tennessee Valley and Southeast Sunday. Threats are damaging winds from a squall line and a couple of tornadoes from supercells. The squall line reaches the Mid-Atlantic by evening.\n\nWinter: Heavy snow continues across the northern Rockies and western High Plains through Sunday evening, with 4-8 inches on Colorado's Palmer Divide, gusts near 50 mph, and Winter Storm Conditions through Sunday afternoon. Dry weather follows in the West.\n\nThe East is well above average Sunday and Monday, then cools to near average behind the front.",
+      "error": null
+    },
+    {
+      "key": "spc_outlook",
+      "title": "SPC Day 1 Convective Outlook",
+      "kind": "text",
+      "credit": "NOAA Storm Prediction Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "The NOAA Storm Prediction Center's Day 1 Convective Outlook, issued 6 December 2026 at 0658 AM CST and valid through 12Z on 7 December, places an enhanced risk (level 3 of 5) of severe thunderstorms across northern Mississippi, northern Alabama, far northwest Georgia, middle Tennessee, and south-central Kentucky. Storms are expected from the Southeast north into the Ohio Valley and east into the southern and central Appalachians, with damaging wind, a few tornadoes, and hail all possible.\n\nA shortwave trough over central Oklahoma is forecast to move northeast, reaching the Lower Ohio Valley by 00Z and the western Northeast by 12Z, accelerated by a deep trough crossing the Upper Great Lakes. Mid-level winds above 100 kt are forecast over the Ohio Valley after 21Z, and 50+ kt low-level flow will expand northeast. Kinematics are strong, but thermodynamics are limited: cloud cover, weak heating, and poor lapse rates keep buoyancy modest. Convection is expected in bands largely parallel to the shear, so elevated storms are possible, though organized line segments capable of strong gusts and some line-embedded or discrete supercells may also develop. Strong low-level shear favors tornadoes from mature supercells. Buoyancy weakens northeast, but damaging gusts may persist into the evening over the middle Ohio Valley and central and southern Appalachians.",
+      "error": null
+    },
+    {
+      "key": "spc_mesoscale",
+      "title": "SPC Mesoscale Discussions",
+      "kind": "text",
+      "credit": "NOAA Storm Prediction Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "Three SPC mesoscale discussions, issued early December 6, 2026.\n\nMD 2506 (issued 0523 AM CST, valid to 1230Z): Northeast Louisiana into central Mississippi. The tornado and damaging wind threat continues under Tornado Watch 714, which expires at 6 AM CST. A new tornado watch is expected this morning. Peak tornado intensity 85-110 mph; peak gusts up to 60 mph, possibly higher locally where surface heating increases.\n\nMD 2505 (issued 0431 AM CST, valid to 1230Z): Northeast Arkansas into western Kentucky. A watch is unlikely (20 percent chance). Storms are becoming more surface-based as dewpoints rise, and a 47 kt gust was measured at KARG. The greater damaging wind threat is expected after 12Z. Peak tornado intensity up to 90 mph; gusts 55-70 mph.\n\nMD 2504 (issued 0313 AM CST, valid to 1045Z): West-central Mississippi, within Tornado Watch 714. Discrete cells in a storm cluster may produce a tornado or two over the next 3-4 hours as low-level shear increases, and an eastward watch extension may be needed. Peak tornado intensity 100-125 mph; peak gusts up to 60 mph.",
+      "error": null
+    },
+    {
+      "key": "tropics",
+      "title": "NHC Tropical Weather Outlooks",
+      "kind": "text",
+      "credit": "NOAA National Hurricane Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "As of 700 PM EST Monday, November 30, 2026, the National Hurricane Center expects no tropical cyclone formation in the Atlantic, Caribbean Sea, or Gulf of America over the next 7 days. This is the last regularly scheduled Tropical Weather Outlook of the 2026 Atlantic hurricane season.\n\nAs of 1000 PM PST Monday, November 30, 2026, the Center also expects no tropical cyclone formation in the eastern and central North Pacific east of 180 degrees longitude over the next 7 days. This is the last regularly scheduled outlook of the 2026 East Pacific season.\n\nFor both basins, routine outlooks resume May 15, 2027. Until then, Special Tropical Weather Outlooks will be issued if conditions warrant.",
+      "error": null
+    },
+    {
+      "key": "nhc_storms",
+      "title": "NHC Active Storm Advisories",
+      "kind": "text",
+      "credit": "NOAA National Hurricane Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "No tropical cyclones are currently active according to the National Hurricane Center, and no advisories are being issued. The product states no as-of date, so the timing of this status cannot be confirmed from the product itself. Anyone relying on it should check the NHC for a current time stamp before drawing conclusions about tropical activity.",
+      "error": null
+    },
+    {
+      "key": "enso",
+      "title": "ENSO State (Oceanic Niño Index)",
+      "kind": "text",
+      "credit": "NOAA Climate Prediction Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "The Oceanic Niño Index shows a warm-phase ENSO state that is strengthening through 2026. The three-month anomaly rises steadily from +0.11°C in FMA to +0.46°C in MAM, +0.95°C in AMJ, +1.39°C in MJJ, +1.80°C in JJA, +2.16°C in JAS, +2.51°C in ASO, and +2.73°C in SON. Values this high are in the strong El Niño range, and the anomaly has been climbing every season in the table, though the seasonal gain eased to +0.22°C in the most recent step. Absolute SST totals rise in parallel, from 27.34 to 29.44.",
+      "error": null
+    },
+    {
+      "key": "teleconnections",
+      "title": "Teleconnection Indices (PNA, AO, NAO)",
+      "kind": "text",
+      "credit": "NOAA Climate Prediction Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "Teleconnection indices as of 2026-11-30. CPC has not updated this table, and all three indices are six days old. Do not treat these values as current.\n\nPNA: +0.64 on the latest day, after a window peak of +1.37. The 7-day mean rose to +1.07 from +0.81, so the positive phase (western North American ridging, eastern troughing) strengthened over the week before easing in the last few days.\n\nAO: +0.09 latest, near neutral. The 7-day mean of +0.31 was little changed from the prior week, and daily values swung from -0.55 to +0.99 within the window. There is no clear high-latitude blocking signal.\n\nNAO: +1.34 latest, strongly positive. The 7-day mean rose to +0.84 from +0.27. Per the product, the NAO influences whether an eastern cutoff can escape.\n\nThese are observed values, and the extratropical signal is weaker than in winter, so treat them as directional support only.",
+      "error": null
+    }
+  ]
+}
