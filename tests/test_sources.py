@@ -214,7 +214,14 @@ class TestDailyIndexSeries:
     def test_summary_handles_a_series_shorter_than_two_weeks(self):
         short = "2026 7 28 0.40\n2026 7 29 0.60"
         summary = summarize_daily_index("AO", "note", parse_daily_index_series(short))
-        assert "no prior week available" in summary
+        assert "7-day mean unavailable" in summary
+
+    def test_summary_does_not_bridge_gaps_to_make_a_week(self):
+        series = parse_daily_index_series(self.TABLE)
+        recent_gap = [(day, value) for day, value in series if day != date(2026, 7, 26)]
+        prior_gap = [(day, value) for day, value in series if day != date(2026, 7, 19)]
+        assert "7-day mean unavailable" in summarize_daily_index("PNA", "note", recent_gap)
+        assert "no complete prior week" in summarize_daily_index("PNA", "note", prior_gap)
 
     def test_summary_raises_when_nothing_parsed(self):
         with pytest.raises(SourceError):
@@ -241,44 +248,120 @@ class TestTeleconnectionFreshness:
             rows.append(f"{day.year} {day.month} {day.day} {value}")
         return "\n".join(rows)
 
-    def run_collector(self, monkeypatch, tables_by_host):
+    @staticmethod
+    def csv_table(name: str, product: str, last_day: date, value: float) -> str:
+        rows = [f"year,month,day,{name.lower()}_index_{product.lower()}"]
+        for offset in range(20, -1, -1):
+            day = last_day - timedelta(days=offset)
+            rows.append(f"{day.year},{day.month},{day.day},{value}")
+        return "\n".join(rows)
+
+    def run_collector(self, monkeypatch, tables, today):
         from tlaloc import sources
+
+        requests = []
 
         def fake_fetch(url, max_chars):
-            for host, text in tables_by_host.items():
-                if url.startswith(host):
-                    if text is None:
-                        raise sources.SourceError("down")
-                    return text
-            raise sources.SourceError("unknown host")
+            requests.append(url)
+            for prefix, body in tables.items():
+                if url.startswith(prefix):
+                    return body
+            raise sources.SourceError("down")
 
         monkeypatch.setattr(sources, "fetch_text", fake_fetch)
-        return sources.collect_teleconnection_indices()
+        return sources.collect_teleconnection_indices(today), requests
 
-    def test_prefers_the_fresher_host_and_skips_warning(self, monkeypatch):
+    def test_uses_verified_cdas_schema_without_probing_core_early(self, monkeypatch):
         from tlaloc import sources
 
-        today = datetime.now(timezone.utc).date()
+        today = date(2026, 12, 13)
+        tables = {
+            sources.daily_index_candidates(name, today)[0][1]:
+                self.csv_table(name, "CDAS", today - timedelta(days=3), 0.9)
+            for name in ("AO", "NAO", "PNA")
+        }
+        report, requests = self.run_collector(monkeypatch, tables, today)
+        assert report.status == "ok"
+        assert report.raw_text.count("latest 2026-12-10: +0.90") == 3
+        assert report.raw_text.count("source: CDAS; latest observation age: 3 days") == 3
+        assert "STALE" not in report.raw_text
+        assert set(requests) == tables.keys()
+
+    def test_uses_core_when_live_with_per_index_cdas_fallback(self, monkeypatch):
+        from tlaloc import sources
+
+        today = sources.CPC_CORE_START
+        base = sources.CPC_DAILY_INDEX_HOSTS[0]
+        tables = {
+            f"{base}/daily.ao.core.z1000.1950101_current.csv":
+                self.csv_table("AO", "CORe", today - timedelta(days=1), 0.9),
+            f"{base}/norm.daily.ao.cdas.z1000.19500101_current.csv":
+                self.csv_table("AO", "CDAS", today, -0.9),
+            f"{base}/daily.pna.core.z500.19500101_current.csv":
+                "year,month,day,pna_index_core\n2027,2,14,0.8",
+            f"{base}/norm.daily.pna.cdas.z500.19500101_current.csv":
+                self.csv_table("PNA", "CDAS", today, -0.8),
+            f"{base}/norm.daily.nao.cdas.z500.19500101_current.csv":
+                self.csv_table("NAO", "CDAS", today, 0.4),
+        }
+        report, requests = self.run_collector(monkeypatch, tables, today)
+        assert report.status == "ok"
+        assert report.raw_text.count("source: CORe") == 2
+        assert report.raw_text.count("source: CDAS") == 1
+        assert "latest 2027-02-14: +0.80" in report.raw_text
+        assert "-0.80" not in report.raw_text
+        assert "7-day mean unavailable" in report.raw_text
+        assert not any("ao.cdas.z1000" in url or "pna.cdas.z500" in url for url in requests)
+
+    def test_skips_future_duplicate_missing_and_nonfinite_csv_rows(self, monkeypatch):
+        from tlaloc import sources
+
+        today = sources.CPC_CORE_START
+        core, cdas, *_ = sources.daily_index_candidates("PNA", today)
+        correct = "year,month,day,pna_index_cdas"
+        report, _ = self.run_collector(monkeypatch, {
+            core[1]: correct + "\n2027,2,15,0.99",  # Wrong dataset column.
+            cdas[1]: correct + "\n2027,2,20,0.95\n2027,2,14,0.10\n2027,2,14,0.25"
+            "\n2027,2,15,NaN\n2027,2,15,Inf\n2027,2,15,-999\n2027,2,15,",
+        }, today)
+        assert report.status == "ok"
+        assert "2027-02-14: +0.25" in report.raw_text
+        assert "daily, oldest to newest: +0.25" in report.raw_text
+        assert "No usable observations for: AO, NAO." in report.raw_text
+
+    def test_prefers_the_fresher_legacy_host_if_csv_unavailable(self, monkeypatch):
+        from tlaloc import sources
+
+        today = date(2026, 12, 13)
         stale_host, fresh_host = sources.CPC_DAILY_INDEX_HOSTS
-        report = self.run_collector(monkeypatch, {
-            stale_host: self.table(today - timedelta(days=9), 0.1),
-            fresh_host: self.table(today - timedelta(days=1), 0.9),
-        })
+        # Match only legacy URLs, not the CSV on the first host.
+        report, _ = self.run_collector(monkeypatch, {
+            f"{host}/{filename}": self.table(today - timedelta(days=age), value)
+            for host, age, value in ((stale_host, 9, 0.1), (fresh_host, 1, 0.9))
+            for filename, _ in sources.CPC_DAILY_INDEX_FILES.values()
+        }, today)
         assert report.status == "ok"
         assert "+0.90" in report.raw_text
+        assert "source: legacy ASCII" in report.raw_text
         assert "STALE" not in report.raw_text
 
-    def test_flags_stale_data_when_every_host_is_old(self, monkeypatch):
+    def test_flags_stale_data_and_keeps_the_newest_available_series(self, monkeypatch):
         from tlaloc import sources
 
-        today = datetime.now(timezone.utc).date()
-        hosts = sources.CPC_DAILY_INDEX_HOSTS
-        report = self.run_collector(
-            monkeypatch, {h: self.table(today - timedelta(days=8)) for h in hosts}
-        )
+        today = sources.CPC_CORE_START
+        core, cdas, *_ = sources.daily_index_candidates("PNA", today)
+        report, _ = self.run_collector(monkeypatch, {
+            core[1]: self.csv_table("PNA", "CORe", today - timedelta(days=9), 0.1),
+            cdas[1]: self.csv_table("PNA", "CDAS", today - timedelta(days=8), 0.8),
+        }, today)
         assert report.status == "ok"
+        assert "source: CDAS" in report.raw_text
         assert "STALE" in report.raw_text
         assert "8 days old" in report.raw_text
+
+    def test_fails_when_no_index_has_usable_data(self, monkeypatch):
+        report, _ = self.run_collector(monkeypatch, {}, date(2026, 12, 13))
+        assert report.status == "failed"
 
 
 class TestActiveStorms:

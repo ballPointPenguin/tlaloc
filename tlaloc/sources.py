@@ -12,6 +12,7 @@ Each collector returns a SourceReport. Collectors never raise: any failure is
 captured on the report so the pipeline can degrade gracefully.
 """
 
+import csv
 import re
 import traceback
 from dataclasses import dataclass
@@ -762,9 +763,27 @@ CPC_DAILY_INDEX_FILES = {
         "North Atlantic Oscillation; influences whether an eastern cutoff can escape",
     ),
 }
-# These tables run daily from 1950, so the whole file has to come down for the
-# tail to be the most recent data (same reason as the ONI table above).
-DAILY_INDEX_MAX_CHARS = 900_000
+# NOAA's published transition is on or about this date. Keep trying CDAS
+# if CORe is unavailable, invalid, or behind the freshness threshold.
+CPC_CORE_START = date(2027, 2, 15)
+# NOAA's published AO CORe filename has an unpadded month.
+CPC_DAILY_INDEX_CSV_FILES = {
+    # (CDAS, CORe), per NWS Service Change Notice 26-102 and its path table.
+    "PNA": (
+        "norm.daily.pna.cdas.z500.19500101_current.csv",
+        "daily.pna.core.z500.19500101_current.csv",
+    ),
+    "AO": (
+        "norm.daily.ao.cdas.z1000.19500101_current.csv",
+        "daily.ao.core.z1000.1950101_current.csv",
+    ),
+    "NAO": (
+        "norm.daily.nao.cdas.z500.19500101_current.csv",
+        "daily.nao.core.z500.19500101_current.csv",
+    ),
+}
+# Fetch full tables (current CSVs are ~0.8 MB) so the tail is not lost.
+DAILY_INDEX_MAX_CHARS = 2_000_000
 TELECONNECTION_DAYS = 14
 # CPC's daily tables sometimes stop updating for days. A series whose newest row is
 # older than this is flagged as stale in the briefing rather than passed off as
@@ -788,10 +807,48 @@ def parse_daily_index_series(text: str) -> list[tuple[date, float]]:
             value = float(parts[3])
         except ValueError:
             continue  # header or comment line
-        if abs(value) > DAILY_INDEX_VALUE_LIMIT:
+        if not abs(value) <= DAILY_INDEX_VALUE_LIMIT:
             continue  # missing-data sentinel
         series.append((day, value))
     return series
+
+
+def parse_daily_index_csv(text: str, name: str, product: str) -> list[tuple[date, float]]:
+    """Read a CPC daily monitoring CSV, not a forecast or another index."""
+    rows = csv.DictReader(text.lstrip("\ufeff").splitlines())
+    columns = {field.strip().lower(): field for field in rows.fieldnames or ()}
+    date_fields = ("year", "month", "day")
+    index = name.lower()
+    value_fields = [f"{index}_index_{product.lower()}"]
+    if product == "CORe":
+        # The replacement is not live yet; also allow an index-specific,
+        # dataset-neutral header, but never a CDAS column at the CORe URL.
+        value_fields.append(f"{index}_index")
+    value_field = next((columns[key] for key in value_fields if key in columns), None)
+    if value_field is None or not all(key in columns for key in date_fields):
+        return []
+    series: dict[date, float] = {}
+    for row in rows:
+        try:
+            day = date(*(int(row[columns[key]]) for key in date_fields))
+            value = float(row[value_field])
+        except (TypeError, ValueError):
+            continue
+        if abs(value) <= DAILY_INDEX_VALUE_LIMIT:
+            series[day] = value
+    return sorted(series.items())
+
+
+def daily_index_candidates(name: str, today: date) -> list[tuple[str, str]]:
+    """Return (dataset label, URL) pairs in preference order."""
+    cdas, core = CPC_DAILY_INDEX_CSV_FILES[name]
+    base = CPC_DAILY_INDEX_HOSTS[0]
+    candidates = [("CDAS", f"{base}/{cdas}")]
+    if today >= CPC_CORE_START:
+        candidates.insert(0, ("CORe", f"{base}/{core}"))
+    legacy, _ = CPC_DAILY_INDEX_FILES[name]
+    candidates.extend(("legacy ASCII", f"{host}/{legacy}") for host in CPC_DAILY_INDEX_HOSTS)
+    return candidates
 
 
 def summarize_daily_index(
@@ -803,16 +860,24 @@ def summarize_daily_index(
     little, but a PNA falling half a standard deviation in a week is a real
     signal about an amplified ridge relaxing.
     """
-    recent = series[-days:]
-    if not recent:
+    if not series:
         raise SourceError(f"{name} index table contained no usable rows")
-    latest_day, latest = recent[-1]
-    week = [value for _day, value in recent[-7:]]
-    prior = [value for _day, value in recent[-14:-7]]
+    latest_day, latest = series[-1]
+    cutoff = latest_day - timedelta(days=days - 1)
+    recent = [(day, value) for day, value in series[-days:] if day >= cutoff]
+    observations = dict(recent)
+    week = [observations.get(latest_day - timedelta(days=i)) for i in range(7)]
+    prior = [observations.get(latest_day - timedelta(days=i)) for i in range(7, 14)]
+    week_values = [value for value in week if value is not None]
+    prior_values = [value for value in prior if value is not None]
     lines = [f"{name} ({note})", f"  latest {latest_day.isoformat()}: {latest:+.2f}"]
-    week_mean = sum(week) / len(week)
-    if prior:
-        prior_mean = sum(prior) / len(prior)
+    if len(week_values) < 7:
+        lines.append("  7-day mean unavailable (missing observations)")
+    elif len(prior_values) < 7:
+        lines.append(f"  7-day mean {sum(week_values) / 7:+.2f} (no complete prior week)")
+    else:
+        week_mean = sum(week_values) / 7
+        prior_mean = sum(prior_values) / 7
         change = week_mean - prior_mean
         if change > TELECONNECTION_TREND_THRESHOLD:
             trend = "rising"
@@ -824,19 +889,15 @@ def summarize_daily_index(
             f"  7-day mean {week_mean:+.2f} vs. prior 7-day mean {prior_mean:+.2f} "
             f"({change:+.2f}, {trend})"
         )
-    else:
-        lines.append(f"  7-day mean {week_mean:+.2f} (no prior week available)")
     dailies = " ".join(f"{value:+.2f}" for _day, value in recent)
     lines.append(f"  daily, oldest to newest: {dailies}")
+    if len(recent) < days:
+        lines.append(f"  {len(recent)} of {days} calendar days have observations.")
     return "\n".join(lines)
 
 
-def collect_teleconnection_indices() -> SourceReport:
-    """Daily PNA/AO/NAO in standardized units, with week-over-week trends.
-
-    Each index is fetched independently: a single missing table degrades the
-    source rather than failing it, since any one index still carries signal.
-    """
+def collect_teleconnection_indices(today: date | None = None) -> SourceReport:
+    """Read one monitoring dataset per index so trends never mix baselines."""
     report = SourceReport(
         key="teleconnections",
         title="Teleconnection Indices (PNA, AO, NAO)",
@@ -845,43 +906,55 @@ def collect_teleconnection_indices() -> SourceReport:
     )
     blocks = []
     errors = []
-    today = datetime.now(timezone.utc).date()
-    for name, (filename, note) in CPC_DAILY_INDEX_FILES.items():
-        # Hosts can mirror the same table at different freshness, so keep the
-        # newest series and only stop early once one is current.
+    missing = []
+    today = today or datetime.now(timezone.utc).date()
+    for name, (_, note) in CPC_DAILY_INDEX_FILES.items():
         best: list[tuple[date, float]] = []
-        for host in CPC_DAILY_INDEX_HOSTS:
+        best_product = ""
+        for product, url in daily_index_candidates(name, today):
             try:
-                text = fetch_text(f"{host}/{filename}", DAILY_INDEX_MAX_CHARS)
+                text = fetch_text(url, DAILY_INDEX_MAX_CHARS)
             except SourceError as exc:
-                errors.append(f"{name} @ {host}: {exc}")
+                errors.append(f"{name} ({product}): {exc}")
                 continue
-            series = parse_daily_index_series(text)
-            if series and (not best or series[-1][0] > best[-1][0]):
-                best = series
-            if best and (today - best[-1][0]).days <= TELECONNECTION_STALE_DAYS:
+            if len(text) >= DAILY_INDEX_MAX_CHARS:
+                errors.append(f"{name} ({product}): table may be truncated")
+                continue
+            if product == "legacy ASCII":
+                parsed = sorted(dict(parse_daily_index_series(text)).items())
+            else:
+                parsed = parse_daily_index_csv(text, name, product)
+            series = [(day, value) for day, value in parsed if day <= today]
+            if not series:
+                errors.append(f"{name} ({product}): no usable observations")
+                continue
+            if not best or series[-1][0] > best[-1][0]:
+                best, best_product = series, product
+            if (today - best[-1][0]).days <= TELECONNECTION_STALE_DAYS:
                 break
         if not best:
-            errors.append(f"{name}: no usable rows from any host")
+            missing.append(name)
             continue
         block = summarize_daily_index(name, note, best)
         age = (today - best[-1][0]).days
+        block += f"\n  source: {best_product}; latest observation age: {age} days"
         if age > TELECONNECTION_STALE_DAYS:
             block += (
                 f"\n  WARNING: STALE — the newest value is {age} days old "
-                f"({best[-1][0].isoformat()}); CPC has not updated this table. "
-                "Do not treat it as current."
+                f"({best[-1][0].isoformat()}); do not treat it as current."
             )
         blocks.append(block)
     if not blocks:
         return report.fail("; ".join(errors) or "no teleconnection indices retrieved")
     header = (
         "Daily CPC teleconnection indices in standardized units, last "
-        f"{TELECONNECTION_DAYS} available days (see each index's date). These are "
+        f"{TELECONNECTION_DAYS} calendar days ending at each index's latest observation. These are "
         "observed values, not forecasts, and "
         "extratropical teleconnections are weaker and less canonical in summer than in "
         "winter — treat a summer index as directional support, not as evidence on its own."
     )
+    if missing:
+        blocks.append(f"No usable observations for: {', '.join(missing)}.")
     report.raw_text = "\n\n".join([header] + blocks)[:MAX_TEXT_CHARS]
     return report
 
