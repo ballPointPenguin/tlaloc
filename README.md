@@ -38,6 +38,13 @@ collect  ->  interpret (one Claude call per source)  ->  synthesize (one meta ca
 | Oceanic Niño Index table | data | NOAA CPC |
 | Daily teleconnection indices (PNA, AO, NAO) | data | NOAA CPC |
 
+The teleconnection collector uses NOAA's daily CDAS monitoring CSVs. Starting around
+the [announced February 15, 2027 transition](https://www.weather.gov/media/notification/pdf_2026/scn26-102_TeleconnectionsUpdates-WPC_EPD.pdf),
+it tries the documented CORe CSVs first, falling back to CDAS and then the legacy
+text mirrors if necessary. Each trend uses one dataset and requires two full
+calendar weeks of observations; the source and observation age are reported for
+each index, and observations more than three days old are marked stale.
+
 Each chart gets an independent vision interpretation; each text product gets a short
 distillation. These per-source summaries are the building blocks. (A stable
 Mexico-specific product from SMN/CONAGUA is a future candidate; for now Mexico is
