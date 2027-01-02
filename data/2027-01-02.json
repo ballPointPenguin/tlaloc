@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T13:34:58Z",
+  "synthesis": {
+    "headline": "Powerful western trough ejects: Arizona heavy snow, High Plains squall line tonight, California rain returns",
+    "narrative": "The Pacific trough behind yesterday's rare High Risk flooding in Southern California is pushing inland, with its surface lows, about 991-994 mb, over Nevada, Utah and the central Rockies. A cold front has brought 1-3 inches of rain to Arizona, southern Nevada and New Mexico, where Flood Watches ease this afternoon. Above 6000 feet in the Intermountain West, 1-2 feet of snow and gusts over 60 mph fall under Winter Storm Warnings. Tonight SPC's Slight Risk covers the northeast Texas Panhandle, northwest Oklahoma and southwest-to-central Kansas. A squall line forming near 00 UTC should race northeast with 60-80 mph gusts and possibly a brief mesovortex tornado. California gets a weak-to-moderate atmospheric river late today into Sunday with 1-3 inches. A Slight Risk of excessive rain covers the far northern coast today and the central coast Sunday, where soils are saturated.\n\nAloft, this is an open, positively tilted wave, not a cutoff. The trough core reads 546-552 dam over the northern Rockies, a jet streak above 70 kt wraps from California into the Four Corners and Colorado, and a ridge holds 583-586 dam over the Gulf Coast. A compact dry intrusion on the trough's back side, along the California and Oregon coast, marks the upper forcing. Gulf moisture is modest: dewpoints reach the 50s in northwest Texas and Kansas, giving only 250-750 J/kg MLCAPE under 70+ kt midlevel flow. In that low-instability, high-shear setup, damaging wind is the main threat. On Sunday the trough loses amplitude as it lifts northeast, and the cold front slows.\n\nThat slowing front moves the severe threat south. Sunday brings a Marginal Risk from northeast Texas into southwest Missouri, where damaging winds are the main threat and a tornado or two is possible if storms become surface-based supercells. Heavy rain is a Marginal risk in the Mississippi Valley, and the front stalls near the central Gulf Coast early next week. On Tuesday through Thursday, a large northeast Pacific low drives more atmospheric rivers into the Pacific Northwest and northern California, with a real flood concern, and another trough follows Friday. The central US runs 20-30°F above normal, with possible records. The CPC outlooks hold the Gulf of Alaska trough at both leads (-12 to -24 dam at 6-10 days, -15 dam at 8-14), so the West Coast storm track persists. The strong Arctic ridge (+21 dam) shifts toward eastern Canada by days 8-14 while heights fall over the southern Plains. That hints the mild interior regime may break after about January 11, but an ensemble mean cannot settle it.",
+    "climate_context": "A strong El Niño frames the season. The Oceanic Niño Index has climbed every season this year, passing the +1.5°C strong threshold in July-September and reaching +2.73°C for September-November 2026. The table doesn't say which values are final. An active, moisture-laden Pacific jet driving repeated atmospheric rivers into California, plus widespread warmth in the northern interior, fits a warm-ENSO winter, although next week's AR focus leans toward the Pacific Northwest and northern California. The CPC teleconnection indices have not updated since November 30 and are left out. The hurricane season is over, and NHC lists no active tropical cyclones.",
+    "regional_notes": "SPC Mesoscale Discussion 0010 (valid through 15Z) covers the Mogollon Rim. Snowfall rates of 2-3 in/hr spread from central into east-central Arizona, fed by strong warm advection and upslope flow. Flagstaff has reported quarter-mile visibility, and rates weaken after daybreak. Separate Marginal excessive-rain areas cover south-central Arizona toward Tucson and coastal San Diego today. In northern Canada, a comma-shaped cloud system northwest of Hudson Bay marks a separate high-latitude low."
+  },
+  "sources": [
+    {
+      "key": "surface",
+      "title": "Surface Analysis",
+      "kind": "image",
+      "credit": "NOAA Weather Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.wpc.ncep.noaa.gov/sfc/namussfcwbg.gif",
+      "summary": "This 0900Z analysis (Jan 2, 2027) shows a deepening Intermountain West/Great Basin low complex: a cluster of low centers labeled roughly 991-994 mb across Nevada, Utah and the central Rockies, with a 997 mb center near the California/Nevada border region. A cold front with a trailing Pacific boundary extends southwest from it toward Baja, while a separate weak low near 1006 mb sits over the central High Plains, Colorado/Kansas area. Farther north, a 1014 mb low and a warm/cold front pair cross the northern Plains and the Canadian Prairies near the top of the chart.\n\nThe main cold front stretches from the central Plains east-southeast across Missouri, the mid-Mississippi Valley and into the Carolinas and Mid-Atlantic, with stationary or warm-front segments along the Texas/Oklahoma area near a 1012 mb low. Another front runs from the Great Lakes toward the Northeast coast, where a small low near 1015 mb appears near the Delmarva/New Jersey coast. Modest highs of roughly 1020-1023 mb sit over the Southeast and off the Gulf Coast, and a weak high near 1013 over the southern High Plains; none of these is strong enough to matter on its own.\n\nThe tightest pressure gradient is over the West and Intermountain region, where the closely packed isobars around the 991-994 mb complex imply strong southerly flow ahead of it and gusty westerlies behind the Pacific front. Gradients are comparatively slack across the Southeast and the southern Plains interior.\n\nLift and moisture focus along the boundary from the southern Plains through the Mississippi and Tennessee Valleys, where warm sector air from the Gulf meets the front, and near the Rockies low complex, where frontal convergence and terrain combine. The dew point values in the 50s and 60s over Texas and the Gulf Coast, against 20s and 30s north of the boundary, underline how sharp that contrast is.",
+      "error": null
+    },
+    {
+      "key": "eccc_surface",
+      "title": "Canadian Surface Analysis",
+      "kind": "image",
+      "credit": "Environment and Climate Change Canada",
+      "status": "ok",
+      "display_url": "https://weather.gc.ca/data/analysis/947_100.gif",
+      "summary": "This CMC surface analysis for 00Z Saturday 2 January 2027 is drawn on a polar projection, so the upper half of the frame is high Arctic. The dominant feature is a very deep low labeled 950 at the far left, with a tightly packed contour field and a cold front and occluded boundary curling around it. Relative to the coastlines and the chart edge, it sits well up and to the left of the continent, so I read it as a North Pacific or Bering Sea system rather than anything over Canada; the exact ocean position is uncertain. A second occluded low, 977 with a 980 center nearby, lies southwest of the continent with a cold front trailing south and then east across the eastern Pacific toward the California coast, and another low near 993 sits on its western flank.\n\nOver the continent itself the pattern is comparatively quiet. A broad ridge of high pressure spans the central interior, with 1030 over the Great Lakes and eastern Midwest region and weaker highs of 1013 to 1017 across the Prairie and northern Plains zone. Small lows of 1007 and 1004 to 1002 sit along the northern side of that ridge, with little frontal structure attached, so gradients there are modest. A front marked along the eastern side of the 1030 high, running south from the lower Great Lakes toward the Gulf coast, likely separates colder interior air from the mild air near the eastern seaboard, and a 1018 low with a warm-sector boundary sits near the Great Lakes and St. Lawrence corridor. Farther south, lows of 996 to 997, 1012 and 1015 over the Southwest, southern Plains and Texas region are broad and weak.\n\nThe Arctic side holds the next strongest signals. A large system near the top right has centers of 976, 985 and 984 with a long occluded front arcing down its eastern flank toward the Atlantic side of the chart, and the surrounding contours are relatively close, so the gradient there is the tightest outside the Pacific storm. North of that, Arctic highs of 1015 and 1039 are paired with lows of 1003 and 994 near the center-top of the frame. The 1039 high in the middle of the frame and the 1046 and 1035 highs toward the upper left appear to be cold continental anticyclones over the Arctic basin and northwestern North America.\n\nThe cross-border setup therefore looks like a strong Pacific storm delivering energy toward the western coast of North America, while the interior is dominated by a strong ridge and the only organized frontal zone on the continent lies near the Great Lakes and eastern U.S. border region. Pressure contours alone do not show moisture or lift, so any precipitation corridor along the Pacific front is implied rather than plotted.",
+      "error": null
+    },
+    {
+      "key": "upper_500mb",
+      "title": "500 mb Analysis",
+      "kind": "image",
+      "credit": "College of DuPage NEXLAB",
+      "status": "ok",
+      "display_url": "https://weather.cod.edu/wxdata/upper/US/500/US500.20270102.12.gif",
+      "summary": "This 1200 UTC 2 January 2027 500 mb analysis shows a high-amplitude, southwest-to-northeast oriented trough over the western and central U.S. The trough axis runs from the Pacific Northwest and Great Basin down toward the Southwest and northern Mexico. Contours in the trough core sit near 546-552 dam over the northern Rockies, and the height field over the southern Plains reads near 571-578 dam. The trough lags a broad downstream ridge over the Southeast and Mid-Atlantic, with heights near 583-586 dam along the Gulf Coast and lower Mississippi Valley.\n\nThe strongest winds form a broad jet streak on the western side of the trough, its core exceeding 70 kt (the maroon shading) from roughly the California and Nevada region into the Four Corners area and Colorado Rockies. The isotachs bend cyclonically around the trough base, so the wind maximum parallels the height gradient on the back side of the system. A second, weaker speed max of 55-65 kt sits over the Mid-Atlantic and southern New England on the eastern flank of the downstream ridge, with the contours there turning anticyclonically before the flow heads northeast.\n\nThe trough tilts positive, or southwest-to-northeast, so it has not yet begun to go negative. The contours remain open across the central U.S. and I see no closed height center, so this is an open wave in the westerlies and not a self-retaining cutoff. A separate closed low is visible well to the northeast, labeled L near the Maritimes and Newfoundland, with heights near 540 dam around the center. It appears to be a remnant of a previous system now moving downstream of the eastern ridge, and it is not part of the western trough.\n\nThe overall pattern reads as an amplified, relatively progressive longwave train: western trough, eastern ridge, departing low to the northeast. I see no Rex block here, since there is no anticyclone stacked poleward of a cutoff low. Instead, we have a trough-ridge couplet with the ridge sitting over the eastern states and the trough poised to shift east, though the fairly strong cross-contour flow in the eastern ridge suggests steady, unblocked advance.",
+      "error": null
+    },
+    {
+      "key": "airmass",
+      "title": "Air Mass RGB (GOES-19)",
+      "kind": "image",
+      "credit": "NOAA NESDIS / GOES East",
+      "status": "ok",
+      "display_url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/AirMass/20270021321_GOES19-ABI-CONUS-AirMass-2500x1500.jpg",
+      "summary": "This 13:21Z Air Mass RGB on 2 January shows a broad trough over the western U.S. with a large green, moist tropical airmass filling the Gulf of Mexico, the Gulf Coast states and the southern Atlantic coast. The most conspicuous feature is the cloud-topped band running from the Pacific Northwest and northern Rockies southward through the Intermountain West toward the Desert Southwest, with the strongest white cloud shields over Idaho, Montana, Wyoming and Utah. West of that band, a saturated red-orange and purple dry signature hugs the California and Oregon coast and the offshore Pacific, consistent with dry upper-level air wrapping around the back (western) flank of the trough; its compact, elongated form on the cyclonic side of the flow is the classic look of a dry intrusion.\n\nFarther east, a swath of blue-teal extends from the Dakotas and Minnesota through Iowa and Missouri, marking cool, dry upper-tropospheric air ahead of the Rockies cloud band. The sharpest color contrast, from teal and green to orange-brown, runs from the western Great Lakes southward toward the Ohio Valley and then along the Southeast coast, and is the likely jet corridor, though no winds are plotted to pin an axis. Over the Mid-Atlantic and Northeast, orange and purple tones with scattered cloud streaks, including a band off the Carolina coast, suggest a dry, cyclonically curved flow on the upstream side of the cyclone offshore.\n\nAt the far right edge, a large comma-shaped white cloud mass in the north Atlantic marks a mature cyclone, and a separate swirl of cloud to its south near 30N suggests another weaker system or cutoff. Organized deep convection is not evident over the CONUS or Gulf; the moist green air there looks largely cloud-free, with only patchy thin cloud over Mexico.",
+      "error": null
+    },
+    {
+      "key": "airmass_fd",
+      "title": "Air Mass RGB Full Disk (GOES-19)",
+      "kind": "image",
+      "credit": "NOAA NESDIS / GOES East",
+      "status": "ok",
+      "display_url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/AirMass/20270021310_GOES19-ABI-FD-AirMass-1808x1808.jpg",
+      "summary": "The most striking feature is a mature, occluded cyclone over the northwest Atlantic east of Newfoundland and Labrador, with a tight comma-shaped white cloud head and a dark red-orange dry slot wrapping into its core. The dark red-orange near the center is consistent with a stratospheric-intrusion signature on the cyclonic side of the flow, and a long, narrow band of white cloud trails southward from it toward the Lesser Antilles, marking the trailing cold front. A second, smaller cloud shield with a similar comma structure sits near the top of the disk over northern Canada, northwest of Hudson Bay, with dry reddish air adjacent to it on the cyclonic side. A weaker, diffuse cloud area lies off the Mid-Atlantic coast just south of the larger Atlantic system.\n\nAcross Canada and the Arctic edge, purple and blue tones dominate the limb. The contrast between these cold, dry upper-tropospheric air masses and the orange and green air farther south implies the polar jet corridor, running roughly west to east across southern Canada and bending around the two lows. Since this is an air mass composite, that jet position is an inference from the color boundary, not a plotted wind field, and limb distortion makes high-latitude placement approximate.\n\nTropical moisture (green) covers Mexico, Central America, the Caribbean, and the equatorial Pacific and Atlantic, with no organized tropical cyclone visible. Scattered white convective clusters are visible over the eastern Pacific near the equator west of South America and over northern South America and the Amazon. Broad orange-brown dry air over the subtropical North Atlantic and the Gulf of Mexico is consistent with subsident air under the subtropical ridge, not a stratospheric intrusion. A large swirl of dry air and cloud is also visible on the far right limb over the eastern Atlantic, and another frontal cloud band appears over the far southeastern Pacific and the southwestern Atlantic near the southern tip of South America.",
+      "error": null
+    },
+    {
+      "key": "cpc_610day",
+      "title": "CPC 6-10 Day Temperature Outlook",
+      "kind": "image",
+      "credit": "NOAA Climate Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/610temp.new.gif",
+      "summary": "This CPC 6-10 day outlook, valid January 7-11, 2027, favors above-normal temperatures across essentially the entire contiguous U.S., with no below-normal area anywhere in the lower 48. Probabilities are highest across the northern tier, where the darkest shades appear: 80-90% over northern Minnesota, the Upper Peninsula of Michigan, New York and northern New England, with a small 90-100% core over Vermont, New Hampshire and Maine. A broad 60-80% swath covers the Pacific Northwest, northern Rockies, Dakotas, Upper Midwest, Great Lakes and Mid-Atlantic, while the weakest signal, 40-50% with a small 33-40% pocket over southern Florida, sits over the southern Rockies, Texas and the Gulf Coast states.\n\nThe gradient from northern to southern values, with the highest confidence in the north, is the chart's main structural feature. Because this is a probability of tercile category and not a temperature departure, the shading shows forecast confidence in the warm category rather than the size of the warmth. The higher northern values fit the larger day-to-day variability there, so a given shift toward warm translates into a larger probability.\n\nOutside the lower 48, Alaska is mostly near normal, with leaning-below tones in the west and Bering Sea coast, a narrow leaning-above strip along the eastern interior, and likely-above in the southeast Panhandle. The Aleutians lean below normal, and Hawaii is near normal.\n\nOn the upper-level regime, the chart does not plot heights, so the following is an implication only. Widespread above-normal probabilities with no cold signal anywhere in the CONUS are consistent with mild Pacific-origin flow or a ridge-dominated pattern across much of the continent, and with cold air confined well north of the border. The extra confidence across the northern tier and Northeast could suggest that flow there is least likely to support Arctic intrusions. The flat, weak signal in the south leaves more room for a change than in the north. Because the outlook shows no compensating cold region, it gives little hint of a developing trough that would break the regime within this window, so persistence of the mild pattern through the period is the favored reading. A breakdown beyond day 10 cannot be judged from this chart alone.",
+      "error": null
+    },
+    {
+      "key": "cpc_610day_500mb",
+      "title": "CPC 6-10 Day 500 mb Height Outlook",
+      "kind": "image",
+      "credit": "NOAA Climate Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/610day.03.gif",
+      "summary": "This is the CPC 6-10 day 500 mb height outlook, made 1 Jan 2027 and valid Jan 7-11, with solid green contours for heights and dashed red/blue contours for anomalies at 60 m intervals. The chart labels heights in meters (5100 to 5760 m, i.e. 510 to 576 dam), so I give both. The dominant feature is a strong positive anomaly center over the Canadian Arctic and northern Hudson Bay region, with dashed red contours packed tightly around it and labels reaching 210 m (about 21 dam) near the center, a very large departure that reads as a strong high-latitude ridge or blocking signal. Negative anomalies appear as a broad trough over the Gulf of Alaska and northeast Pacific (labels near -120 to -240 m, roughly 12 to 24 dam below normal) and as another negative area over the eastern Gulf of Mexico and southeastern U.S. (about -60 m, 6 dam).\n\nThe height contours show a large-amplitude pattern: a ridge axis runs north from western Canada toward the Arctic, with height contours bulging poleward over the Yukon and western Canada, and a deep trough lies just off the west coast of North America. The 5400 m (540 dam) contour reaches into central Canada near 55 to 60N. Eastern North America has a downstream trough-like sag in the contours from the Great Lakes toward the Southeast and Atlantic, with strongly tilted contours near the northeast coast, so the eastern U.S. sits under southwesterly to westerly flow aloft.\n\nOver the western U.S. the anomaly picture is not one of holding positive heights: the zero (purple dashed) line runs down the West Coast region and interior West, so positive departures are confined mostly to the far northwest and northern Rockies/Canadian Prairies, with the southwestern U.S. and Mexico showing a separate small positive center (about 90 m, roughly 9 dam) near the bottom left. Because the strongest positive anomalies sit well north of 60N and the western U.S. lies between the Pacific trough and the Arctic ridge, the chart does not support a zonal pattern. Instead it shows a meridional, high-amplitude configuration, with ridging at high latitude rather than over the lower 48. It is an ensemble mean, so the amplitude is likely muted relative to individual members.",
+      "error": null
+    },
+    {
+      "key": "cpc_814day_500mb",
+      "title": "CPC 8-14 Day 500 mb Height Outlook",
+      "kind": "image",
+      "credit": "NOAA Climate Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.cpc.ncep.noaa.gov/products/predictions/814day/814day.03.gif",
+      "summary": "This is the CPC 8-14 day 500 mb height outlook (made 01 Jan 2027, valid Jan 9-15), with solid green height contours and dashed anomaly contours at 60 m intervals: red for positive, blue for negative. The contour labels read 5100 to 5760 in meters (about 510-576 dam), and the anomaly labels (-90, -150, 30, 90) are also in meters, i.e. roughly 3 to 15 dam.\n\nThe dominant feature is a large positive anomaly center over the Canadian Arctic and Arctic Archipelago, extending southward across north-central and eastern Canada to Hudson Bay. Its closed red contours reach the 90 m level (about 9 dam) near 70N, with the positive anomaly shield spreading over northern Ontario and Quebec toward the Great Lakes. Western Canada, the northern Rockies, and the northern Plains do not show a positive anomaly core. The 0 (purple) line runs roughly from the Alaska panhandle area through interior western Canada, and the positive anomalies there are weak at most, so the ridge core is clearly displaced east and north of the northern Rockies.\n\nNegative anomalies dominate the rest of the domain. A broad trough with anomalies reaching about -15 dam (-150 m) covers the Gulf of Alaska and northeastern Pacific, and the implied trough axis reaches toward the Pacific Northwest coast. A second negative center of roughly -9 dam (-90 m) lies over the southern Plains and Gulf Coast. The height gradient is tight along the western and southern periphery of the high-latitude ridge, consistent with a strong westerly flow band across the mid-latitudes.\n\nThe overall arrangement is a high-latitude, eastern-Canada-based ridge with troughing both over the Gulf of Alaska and across the south-central U.S., a pattern that would favor cold air lodged over much of the contiguous U.S. rather than a ridge over the West.",
+      "error": null
+    },
+    {
+      "key": "ero_day1",
+      "title": "Excessive Rainfall Outlook (Day 1)",
+      "kind": "image",
+      "credit": "NOAA Weather Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.wpc.ncep.noaa.gov/qpf/94ewbg.gif",
+      "summary": "This Day 1 outlook, valid 12Z Saturday Jan 2 through 12Z Sunday Jan 3, 2027, shows only the two lowest categories. A Slight Risk (at least 15%), the highest category drawn, is a narrow sliver along the far northern California coast, embedded within a larger Marginal Risk (at least 5%) that extends up the coast from roughly north of the San Francisco area into far southwestern Oregon. Two other Marginal Risk areas appear in the Southwest: one over south-central Arizona, in the region south of Phoenix and toward Tucson, and a small one near the southern California coast around the San Diego area. No Moderate or High risk is drawn anywhere in the country.\n\nThe chart gives no direct indication of the driver, but the pattern is consistent with a Pacific system delivering rain to the West Coast, with the narrow coastal Slight Risk suggesting terrain-enhanced rainfall where onshore flow meets the coastal mountains. The Arizona and southern California Marginal areas fit the same broader Pacific trough, though nothing plotted confirms that link. Nothing resembles a tropical system, and no stalled front across the central or eastern U.S. is evident, since those regions carry no risk area at all.",
+      "error": null
+    },
+    {
+      "key": "ero_day2",
+      "title": "Excessive Rainfall Outlook (Day 2)",
+      "kind": "image",
+      "credit": "NOAA Weather Prediction Center",
+      "status": "ok",
+      "display_url": "https://www.wpc.ncep.noaa.gov/qpf/98ewbg.gif",
+      "summary": "This Day 2 outlook, valid 12Z Sunday January 3 through 12Z Monday January 4, 2027, shows only two risk categories: Marginal (green) and Slight (yellow, outlined in orange). No Moderate or High risk is drawn anywhere on the chart.\n\nThe larger Marginal area forms a north-south band through the central and lower Mississippi Valley. It extends from roughly eastern Kansas and western Missouri down through Arkansas and Louisiana to the Gulf coast near the Louisiana shoreline, with its eastern edge along the Mississippi River into western Mississippi and its western edge reaching into eastern Oklahoma and northeastern Texas.\n\nThe second area lies along the California coast, where a Marginal zone runs from the northern part of the state southward past the Bay Area into Southern California. Embedded within it is a small Slight risk area along the central California coast, with the orange outline appearing to hug the coastal ranges in the vicinity of the Central Coast. The Slight area is narrow, and the exact placement relative to specific counties is uncertain at this scale.\n\nThe chart offers no basis for comparing against a Day 1 outlook, so I cannot say whether the risk has grown, shifted or relaxed. The broad, low-end Marginal footprint in the Mississippi Valley and the small Slight pocket in California suggest a modest flash flood threat overall, with California carrying the highest category on the map.",
+      "error": null
+    },
+    {
+      "key": "wpc_discussion",
+      "title": "WPC Short Range Forecast Discussion",
+      "kind": "text",
+      "credit": "NOAA Weather Prediction Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "As of 247 AM EST Sat Jan 2 2027, valid through 12Z Mon Jan 4:\n\nSouthwest: A cold front brings heavy rain and storms to Arizona, southern Nevada, and New Mexico, with 1-3 inches and flash flood risk under Flood Watches easing this afternoon. An occluded low brings 1-2 feet of snow above 6000 feet across the Intermountain West, with gusts over 60 mph and Winter Storm Warnings through Saturday.\n\nCalifornia: A weak to moderate atmospheric river arrives late Saturday into Sunday, with 1-3 inches possible. A Slight Risk of excessive rain covers coastal northern California Saturday and the Bay Area to northern Los Angeles Sunday, due to saturated soils and high rivers.\n\nPlains and South: Saturday evening storms bring a Marginal Risk (1/5) of damaging wind and quarter-inch hail from west Texas to southern Nebraska, with an isolated tornado possible in west Texas and the Oklahoma Panhandle. Sunday brings a marginal severe threat to the Ark-La-Tex and eastern Oklahoma. A front stalls near the central Gulf Coast early next week.\n\nTemperatures: Much above average in the central US, with 70s in Texas. The West is cooler, and the East is seasonably cool, with 20s and 30s lows along the East Coast.",
+      "error": null
+    },
+    {
+      "key": "spc_outlook",
+      "title": "SPC Day 1 Convective Outlook",
+      "kind": "text",
+      "credit": "NOAA Storm Prediction Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "As of 0657 AM CST Saturday, January 2, 2027, the SPC Day 1 outlook (valid 12Z Jan 2 to 12Z Jan 3) places a slight risk of severe thunderstorms over the northeast Texas Panhandle, northwest Oklahoma, and southwest into central Kansas. Scattered severe storms are possible this evening and into the overnight.\n\nA powerful upper trough moves from the Four Corners to the central and southern High Plains by daybreak Sunday. A developing low and lee trough will draw moisture northward, with 50s F dewpoints reaching northwest Texas, Oklahoma, and southwest Kansas by late afternoon. Models show 250 to 750 J/kg MLCAPE and 70+ kt mid-level flow. A north-south band of convection is expected to form over west Texas and the Panhandle toward 00 UTC, then grow into a squall line moving quickly northeast.\n\nA level 1 intensity highlight covers the Texas Panhandle north into southwest and central Kansas. The main hazard is scattered severe gusts of 60 to 80 mph. A embedded mesovortex could cause localized wind damage and possibly a tornado. Severe risk lessens later tonight as instability weakens, with isolated severe wind possible farther south into Oklahoma and north Texas during the late overnight.",
+      "error": null
+    },
+    {
+      "key": "spc_mesoscale",
+      "title": "SPC Mesoscale Discussions",
+      "kind": "text",
+      "credit": "NOAA Storm Prediction Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "Mesoscale Discussion 0010 from the NWS Storm Prediction Center, issued 0403 AM CST Saturday, January 2, 2027, and valid through 1500Z that day (about daybreak local time).\n\nHeavy snow is the concern for the Mogollon Rim area. Snowfall rates of 2 to 3 inches per hour are expected to develop for a few hours and spread east-southeastward from central Arizona into east-central Arizona through daybreak, then weaken substantially. A powerful upper trough moving east over the lower Colorado River Valley is driving intense large-scale ascent across Arizona overnight. Very strong low-level warm advection and upslope flow into the Mogollon Rim are maintaining a moist fetch into the higher terrain. Heavy snow with quarter-mile visibility has already been reported at Flagstaff (KFLG), and onset of heavy rates has begun in north-central Arizona where surface temperatures support snow. REFS short-term guidance shows the heavy-rate area expanding into east-central Arizona through 15Z.\n\nAffected offices: Albuquerque, Tucson, and Flagstaff weather forecast offices.",
+      "error": null
+    },
+    {
+      "key": "tropics",
+      "title": "NHC Tropical Weather Outlooks",
+      "kind": "text",
+      "credit": "NOAA National Hurricane Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "Atlantic (issued 10:05 AM EST, Monday, December 28, 2026): A special outlook covers Central Subtropical Atlantic system AL95, a gale-force non-tropical low more than 1000 miles east-northeast of the Leeward Islands. It has not become better organized since the previous day. It is expected to move north to northwest into strong upper-level winds over the next day or two, and further development is not expected. Formation chances are near 0 percent through both 48 hours and 7 days. No further special outlooks are scheduled unless conditions warrant. Details are in National Weather Service High Seas Forecasts (header NFDHSFAT1).\n\nEast Pacific (issued 10:00 PM PST, Monday, November 30, 2026): This was the last regularly scheduled outlook of the 2026 season. No tropical cyclone formation is expected in the eastern and central North Pacific east of 180 longitude during the next 7 days.\n\nRegular outlooks for both basins resume May 15, 2027. Special outlooks will be issued as conditions warrant during the off-season.",
+      "error": null
+    },
+    {
+      "key": "nhc_storms",
+      "title": "NHC Active Storm Advisories",
+      "kind": "text",
+      "credit": "NOAA National Hurricane Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "NHC currently lists no active tropical cyclones in any basin, and no advisories are being issued. No specific systems, watches, or warnings are in effect, and the product does not include an as-of time, so confirm it is current before relying on this status.",
+      "error": null
+    },
+    {
+      "key": "enso",
+      "title": "ENSO State (Oceanic Niño Index)",
+      "kind": "text",
+      "credit": "NOAA Climate Prediction Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "The Oceanic Niño Index table shows El Niño conditions, with the anomaly rising steadily across the listed seasons. The three-month anomaly climbs from +0.11°C for FMA 2026 to +0.46°C for MAM, +0.95°C for AMJ, +1.39°C for MJJ, +1.80°C for JJA, +2.16°C for JAS, +2.51°C for ASO, and +2.73°C for SON 2026. The absolute (TOTAL) value rises in parallel, from 27.34 to 29.44.\n\nThe trend is one of accelerating warming in the tropical Pacific. Each season's increase is larger than the last through mid-2026, and the anomaly passes the +1.5°C strong El Niño range in the JAS period. The gains slow slightly after JJA but continue through SON. The table gives no issue or as-of date, and it does not label which seasons are observed and which are projected, so the currency of the later values cannot be confirmed from this product alone.",
+      "error": null
+    },
+    {
+      "key": "teleconnections",
+      "title": "Teleconnection Indices (PNA, AO, NAO)",
+      "kind": "text",
+      "credit": "NOAA Climate Prediction Center",
+      "status": "ok",
+      "display_url": null,
+      "summary": "Teleconnection indices from CPC. These are observed daily values, not forecasts. All three are flagged STALE: the newest value in each is from 2026-11-30, 33 days old, and CPC has not updated the table, so none should be treated as current.\n\nAs of 2026-11-30: PNA was +0.64, down from a peak of +1.37 several days earlier. Its 7-day mean rose to +1.07 from +0.81, which favors western North American ridging with eastern troughing. AO was +0.09, near neutral, with a 7-day mean of +0.31 little changed from +0.28, so there was no strong high-latitude blocking signal. NAO was +1.34, the latest in a run of rising positive readings. Its 7-day mean rose to +0.84 from +0.27, indicating a strongly positive North Atlantic pattern that would tend to hinder an eastern cutoff from escaping.\n\nThese indices are directional support only and do not stand on their own.",
+      "error": null
+    }
+  ]
+}
